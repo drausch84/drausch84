@@ -12,7 +12,7 @@ workflow automation, and production support.
 I enjoy solving complex technical problems and transforming business requirements
 into scalable, maintainable, and intuitive software solutions.
 
-[![Portfolio](https://img.shields.io/badge/Professional_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.rauschdevelopment.com)
+[![Portfolio](https://img.shields.io/badge/Professional_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rauschdevelopment.com/portfolio)
 [![Email](https://img.shields.io/badge/Contact_Me-30363D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rausch.david84@gmail.com)
 
 ---
@@ -133,7 +133,7 @@ My public repositories include additional work involving:
 **Explore detailed project showcases, technical experience, and
 professional accomplishments on my portfolio website.**
 
-[Visit my professional portfolio](https://www.rauschdevelopment.com)
+[Visit my professional portfolio](https://rauschdevelopment.com/portfolio)
 
 ---
 
@@ -162,6 +162,6 @@ I am open to senior software engineering opportunities involving
 full-stack development, application architecture, enterprise software,
 and complex technical problem-solving.
 
-- **Portfolio:** [www.rauschdevelopment.com](https://www.rauschdevelopment.com)
+- **Portfolio:** [rauschdevelopment.com](https://rauschdevelopment.com/portfolio)
 - **Email:** [rausch.david84@gmail.com](mailto:rausch.david84@gmail.com)
 - **Location:** Denver, Colorado, United States
