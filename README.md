@@ -2,7 +2,7 @@
 
 ### Software Engineer | Full-Stack Development | Application Architecture
 
-Software engineer with 5 years of professional experience designing, developing,
+Software engineer with 7+ years of professional experience designing, developing,
 and maintaining enterprise software solutions and full-stack web applications.
 
 My work spans the complete software development lifecycle, from application
