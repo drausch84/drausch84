@@ -12,7 +12,7 @@ workflow automation, and production support.
 I enjoy solving complex technical problems and transforming business requirements
 into scalable, maintainable, and intuitive software solutions.
 
-[![Portfolio](https://img.shields.io/badge/Professional_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rauschdevelopment.com/portfolio)
+[![Portfolio](https://img.shields.io/badge/Professional_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rauschdevelopment.com)
 [![Email](https://img.shields.io/badge/Contact_Me-30363D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rausch.david84@gmail.com)
 
 ---
